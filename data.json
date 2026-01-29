@@ -1,0 +1,93 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Aarav Sharma",
+      "age": 27,
+      "ageBand": "26-30",
+      "showAge": true,
+      "city": "Mumbai",
+      "locality": "Bandra",
+      "gender": "Male",
+      "profession": "Software Architect",
+      "education": "IIT Bombay",
+      "height": 180,
+      "datingGoal": "Long-term relationship",
+      "isPremium": true,
+      "values": {
+        "wantsKids": "Someday",
+        "religiousBeliefs": "Spiritual",
+        "exerciseHabits": "Daily",
+        "eatingHabits": "Vegetarian"
+      },
+      "interests": ["Photography", "Travel", "Jazz"],
+      "avatarCategory": "Lone Traveller - Business",
+      "profilePic": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&q=80&w=400",
+      "whyOnApp": "Looking for company",
+      "isKycVerified": true,
+      "isPoliceVerified": true,
+      "stats": { "meetsThisMonth": 4, "meetsTotal": 24, "qualityRating": 4.8 }
+    },
+    {
+      "id": "2",
+      "name": "Priya Iyer",
+      "age": 24,
+      "ageBand": "18-25",
+      "showAge": true,
+      "city": "Bangalore",
+      "locality": "Indiranagar",
+      "gender": "Female",
+      "profession": "UI Designer",
+      "education": "NID",
+      "height": 165,
+      "datingGoal": "Something casual",
+      "isPremium": false,
+      "values": {
+        "wantsKids": "Not sure",
+        "religiousBeliefs": "Atheist",
+        "exerciseHabits": "Yoga",
+        "eatingHabits": "Non-vegetarian"
+      },
+      "interests": ["Hiking", "Baking", "UI/UX"],
+      "avatarCategory": "Lone Traveller - Leisure",
+      "profilePic": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=400",
+      "whyOnApp": "Offering company",
+      "isKycVerified": true,
+      "isPoliceVerified": false,
+      "stats": { "meetsThisMonth": 2, "meetsTotal": 12, "qualityRating": 4.5 }
+    },
+    {
+      "id": "3",
+      "name": "Rohan Das",
+      "age": 29,
+      "ageBand": "26-30",
+      "showAge": true,
+      "city": "Mumbai",
+      "locality": "Colaba",
+      "gender": "Male",
+      "profession": "Investment Banker",
+      "education": "IIM Ahmedabad",
+      "height": 178,
+      "datingGoal": "Looking for marriage",
+      "isPremium": true,
+      "values": {
+        "wantsKids": "Yes",
+        "religiousBeliefs": "Moderate",
+        "exerciseHabits": "Gym",
+        "eatingHabits": "Omnivore"
+      },
+      "interests": ["Stocks", "Golf", "Fine Dining"],
+      "avatarCategory": "Lone Traveller - Business",
+      "profilePic": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=400",
+      "whyOnApp": "Both",
+      "isKycVerified": true,
+      "isPoliceVerified": true,
+      "stats": { "meetsThisMonth": 6, "meetsTotal": 45, "qualityRating": 4.9 }
+    }
+  ],
+  "coinPacks": [
+    { "id": "p1", "coins": 100, "price": 99, "popular": false },
+    { "id": "p2", "coins": 500, "price": 399, "popular": true },
+    { "id": "p3", "coins": 2000, "price": 1499, "popular": false }
+  ]
+}

@@ -1,0 +1,10 @@
+
+{
+  "name": "Meetstreet - Urban Networking & Rewards",
+  "description": "The premier platform for meeting new people in the city. Get rewarded with StreetCoins for sharing coffee, travel, and great company.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
